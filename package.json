@@ -1,0 +1,33 @@
+{
+  "name": "commerce-oracle",
+  "type": "module",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/melusi-k/commerce-oracle.git"
+  },
+  "keywords": [],
+  "author": "Melusi Khumalo",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/melusi-k/commerce-oracle/issues"
+  },
+  "homepage": "https://github.com/melusi-k/commerce-oracle#readme",
+  "dependencies": {
+    "@flue/runtime": "^1.0.0-beta.9",
+    "@flue/shopify": "^1.0.0-beta.1",
+    "@shopify/admin-api-client": "^1.1.2",
+    "dotenv": "^17.4.2"
+  },
+  "devDependencies": {
+    "@flue/cli": "^1.0.0-beta.9",
+    "@types/node": "^26.1.0",
+    "typescript": "^6.0.3"
+  }
+}
